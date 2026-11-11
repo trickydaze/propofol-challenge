@@ -1,0 +1,50 @@
+{
+  "n_episodes": 1324,
+  "expected_episodes": 1324,
+  "episode_count_matches": true,
+  "columns": [
+    "episode_id",
+    "recording_id",
+    "index_time",
+    "index_dose_mg",
+    "cumulative_prior_propofol_mg",
+    "time_since_previous_propofol_s",
+    "eeg_1_available",
+    "eeg_2_available",
+    "ecg_available",
+    "pleth_available",
+    "resp_available",
+    "eleveld_available"
+  ],
+  "missing_by_column": {
+    "episode_id": 0,
+    "recording_id": 0,
+    "index_time": 0,
+    "index_dose_mg": 0,
+    "cumulative_prior_propofol_mg": 0,
+    "time_since_previous_propofol_s": 56,
+    "eeg_1_available": 0,
+    "eeg_2_available": 0,
+    "ecg_available": 0,
+    "pleth_available": 0,
+    "resp_available": 0,
+    "eleveld_available": 0
+  },
+  "unique_episode_ids": 1324,
+  "duplicate_episode_ids": 0,
+  "missing_recording_ids": 0,
+  "n_recordings": 169,
+  "expected_recordings": 169,
+  "recording_count_matches": true,
+  "dose": {
+    "positive": 662,
+    "zero": 662,
+    "negative": 0,
+    "missing_or_non_numeric": 0
+  },
+  "detected_target_column": null,
+  "detected_current_column": null,
+  "detected_direction_column": null,
+  "labelled_episodes": null,
+  "warning": "Target column not recognised automatically. Inspect the data dictionary or separate labels file."
+}

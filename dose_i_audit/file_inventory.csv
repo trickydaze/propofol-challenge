@@ -1,0 +1,8 @@
+file,extension,size_mb,rows,columns,shape,status
+README.md,.md,0.006,,,,not inspected
+SHA256SUMS.txt,.txt,0.0,,,,located; inspect with format-specific reader
+episodes.csv,.csv,0.127,1324.0,12.0,"(1324, 12)",inspected
+labels.csv,.csv,0.047,1324.0,5.0,"(1324, 5)",inspected
+propofol_history.csv,.csv,0.288,8576.0,3.0,"(8576, 3)",inspected
+recordings_info.csv,.csv,0.02,169.0,20.0,"(169, 20)",inspected
+signals.h5,.h5,237.524,,,,located; inspect with format-specific reader

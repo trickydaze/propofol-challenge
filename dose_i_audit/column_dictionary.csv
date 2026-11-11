@@ -1,0 +1,41 @@
+file,column,dtype,missing_n,missing_pct,unique_n,sample_values,possible_link_key,units
+episodes.csv,episode_id,object,0,0.0,1324,"['episode_0001', 'episode_0663', 'episode_0002']",True,verify from documentation
+episodes.csv,recording_id,object,0,0.0,169,"['10-003', '10-005', '10-006']",True,verify from documentation
+episodes.csv,index_time,object,0,0.0,1323,"['2022-01-01 00:00:48.662000', '2022-01-01 00:01:29.642000', '2022-01-01 00:02:41.598000']",False,verify from documentation
+episodes.csv,index_dose_mg,int64,0,0.0,10,"['30', '0', '20']",False,verify from documentation
+episodes.csv,cumulative_prior_propofol_mg,float64,0,0.0,50,"['40.0', '70.0', '120.0']",False,verify from documentation
+episodes.csv,time_since_previous_propofol_s,float64,56,4.23,1249,"['43.108', '40.98', '112.936']",False,verify from documentation
+episodes.csv,eeg_1_available,bool,0,0.0,1,['True'],False,verify from documentation
+episodes.csv,eeg_2_available,bool,0,0.0,2,"['True', 'False']",False,verify from documentation
+episodes.csv,ecg_available,bool,0,0.0,2,"['True', 'False']",False,verify from documentation
+episodes.csv,pleth_available,bool,0,0.0,2,"['True', 'False']",False,verify from documentation
+episodes.csv,resp_available,bool,0,0.0,2,"['True', 'False']",False,verify from documentation
+episodes.csv,eleveld_available,bool,0,0.0,1,['True'],False,verify from documentation
+labels.csv,episode_id,object,0,0.0,1324,"['episode_0001', 'episode_0663', 'episode_0002']",True,verify from documentation
+labels.csv,target_moaas,int64,0,0.0,5,"['4', '2', '3']",False,verify from documentation
+labels.csv,target_offset_s,float64,0,0.0,1138,"['69.192', '60.068', '59.596']",False,verify from documentation
+labels.csv,target_change,int64,0,0.0,3,"['1', '0', '-1']",False,verify from documentation
+labels.csv,direction_of_change,object,0,0.0,3,"['less_responsive', 'unchanged', 'more_responsive']",False,verify from documentation
+propofol_history.csv,episode_id,object,0,0.0,1268,"['episode_0001', 'episode_0002', 'episode_0003']",True,verify from documentation
+propofol_history.csv,time_s,float64,0,0.0,8453,"['-43.108', '-156.044', '-112.936']",False,verify from documentation
+propofol_history.csv,dose_mg,float64,0,0.0,9,"['40.0', '30.0', '20.0']",False,verify from documentation
+recordings_info.csv,recording_id,object,0,0.0,169,"['10-003', '10-005', '10-006']",True,verify from documentation
+recordings_info.csv,ASA,int64,0,0.0,3,"['3', '2', '1']",False,verify from documentation
+recordings_info.csv,age,int64,0,0.0,53,"['54', '37', '66']",False,verify from documentation
+recordings_info.csv,sex,object,0,0.0,2,"['male', 'female']",False,verify from documentation
+recordings_info.csv,height,int64,0,0.0,40,"['170', '186', '155']",False,verify from documentation
+recordings_info.csv,weight,int64,0,0.0,64,"['94', '82', '77']",False,verify from documentation
+recordings_info.csv,bmi,float64,0,0.0,159,"['32.525952', '23.702162', '32.049948']",False,verify from documentation
+recordings_info.csv,drugs_bblocker,bool,0,0.0,2,"['False', 'True']",False,verify from documentation
+recordings_info.csv,drugs_opioids,bool,0,0.0,2,"['False', 'True']",False,verify from documentation
+recordings_info.csv,drugs_neuroleptics,bool,0,0.0,2,"['False', 'True']",False,verify from documentation
+recordings_info.csv,drugs_benzodiazepines,bool,0,0.0,1,['False'],False,verify from documentation
+recordings_info.csv,drugs_antiepileptics,bool,0,0.0,2,"['True', 'False']",False,verify from documentation
+recordings_info.csv,conditions_OHS,bool,0,0.0,1,['False'],False,verify from documentation
+recordings_info.csv,conditions_SAS,bool,0,0.0,2,"['False', 'True']",False,verify from documentation
+recordings_info.csv,conditions_oHE,bool,0,0.0,2,"['False', 'True']",False,verify from documentation
+recordings_info.csv,conditions_CHF,bool,0,0.0,2,"['False', 'True']",False,verify from documentation
+recordings_info.csv,handedness,object,0,0.0,2,"['right', 'left']",False,verify from documentation
+recordings_info.csv,care_type,object,0,0.0,2,"['inpatient', 'outpatient']",False,verify from documentation
+recordings_info.csv,endoscopy_type,object,0,0.0,9,"[""['BSK']"", ""['EGD', 'EUS']"", ""['BSK', 'EBUS']""]",False,verify from documentation
+recordings_info.csv,cv_fold,int64,0,0.0,5,"['0', '2', '1']",False,verify from documentation

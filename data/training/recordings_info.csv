@@ -1,0 +1,170 @@
+recording_id,ASA,age,sex,height,weight,bmi,drugs_bblocker,drugs_opioids,drugs_neuroleptics,drugs_benzodiazepines,drugs_antiepileptics,conditions_OHS,conditions_SAS,conditions_oHE,conditions_CHF,handedness,care_type,endoscopy_type,cv_fold
+10-003,3,54,male,170,94,32.525952,False,False,False,False,True,False,False,False,False,right,inpatient,['BSK'],0
+10-005,2,37,male,186,82,23.702162,False,False,False,False,False,False,False,False,False,right,inpatient,"['EGD', 'EUS']",2
+10-006,2,66,female,155,77,32.049948,False,False,False,False,False,False,False,False,False,right,inpatient,"['BSK', 'EBUS']",2
+10-007,2,57,female,160,60,23.437500,False,False,False,False,False,False,False,False,False,right,inpatient,"['EGD', 'EUS']",1
+10-008,2,64,male,171,68,23.255019,False,False,False,False,False,False,False,False,False,left,inpatient,['EUS'],2
+10-010,2,68,male,180,110,33.950617,False,True,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'EUS']",4
+10-011,3,75,male,170,73,25.259516,True,False,False,False,False,False,True,True,False,right,inpatient,"['EGD', 'colonoscopy']",1
+10-013,3,81,male,168,80,28.344671,True,False,False,False,False,False,False,True,False,right,inpatient,['EGD'],0
+10-014,1,38,female,168,68,24.092971,False,False,False,False,False,False,False,False,True,right,outpatient,['colonoscopy'],4
+10-015,2,43,female,160,91,35.546875,False,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'colonoscopy']",3
+10-017,2,79,male,169,107,37.463674,True,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'colonoscopy']",1
+10-020,2,83,female,156,70,28.763971,True,False,False,False,False,False,False,False,False,right,outpatient,['colonoscopy'],3
+10-021,1,51,female,155,63,26.222685,False,False,False,False,False,False,False,False,False,right,outpatient,['colonoscopy'],0
+10-022,1,30,female,178,65,20.515086,False,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'colonoscopy']",0
+10-023,2,70,female,172,90,30.421850,False,False,False,False,False,False,False,False,False,right,outpatient,['colonoscopy'],1
+10-025,3,69,male,174,68,22.460034,True,True,False,False,False,False,False,False,False,left,inpatient,['BSK'],3
+10-026,3,56,male,187,64,18.301925,True,True,True,False,False,False,False,False,False,right,inpatient,"['EGD', 'EUS']",3
+10-029,2,77,male,169,68,23.808690,True,True,False,False,False,False,False,False,False,right,inpatient,['colonoscopy'],2
+10-030,3,80,female,168,88,31.179138,True,False,False,False,False,False,False,False,False,right,outpatient,['colonoscopy'],3
+10-032,2,74,male,185,93,27.173119,False,False,False,False,False,False,True,False,False,right,outpatient,['colonoscopy'],0
+10-033,2,65,female,162,65,24.767566,False,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'colonoscopy']",2
+10-034,2,83,male,163,65,24.464602,True,False,False,False,False,False,True,False,False,right,outpatient,"['EGD', 'colonoscopy']",1
+10-035,3,51,male,182,60,18.113754,False,False,False,False,False,False,False,False,False,right,inpatient,"['EGD', 'colonoscopy']",2
+10-038,3,78,male,166,64,23.225432,True,False,False,False,False,False,False,False,False,right,inpatient,"['EGD', 'colonoscopy']",0
+10-041,1,21,female,161,55,21.218317,False,False,False,False,False,False,False,False,False,right,inpatient,"['EGD', 'colonoscopy']",2
+10-043,3,56,female,167,100,35.856431,True,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'colonoscopy']",2
+10-046,1,64,male,165,55,20.202020,False,False,False,False,False,False,False,False,False,right,outpatient,['colonoscopy'],4
+10-047,2,70,male,185,117,34.185537,True,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'colonoscopy']",3
+10-048,1,46,male,176,95,30.668905,False,False,False,False,False,False,False,False,False,left,outpatient,"['EGD', 'colonoscopy']",3
+10-049,2,53,male,170,99,34.256055,False,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'EUS']",4
+10-050,3,54,male,178,89,28.089888,False,True,False,False,False,False,False,False,False,right,inpatient,"['BSK', 'EBUS']",1
+10-051,1,22,male,176,73,23.566632,False,False,False,False,False,False,False,False,False,left,outpatient,['EGD'],4
+10-052,2,50,male,174,63,20.808561,True,False,False,False,False,False,False,False,False,right,outpatient,['colonoscopy'],2
+10-053,2,53,male,183,79,23.589835,True,False,False,False,False,False,False,False,False,left,outpatient,"['EGD', 'colonoscopy']",1
+10-054,2,77,male,177,63,20.109164,True,False,False,False,False,False,False,False,False,right,outpatient,['colonoscopy'],4
+10-055,2,75,male,168,62,21.967120,False,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'colonoscopy']",2
+10-056,2,80,male,174,74,24.441802,False,False,False,False,False,False,False,False,False,right,outpatient,['colonoscopy'],3
+10-057,1,51,male,174,90,29.726516,False,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'colonoscopy']",2
+10-058,2,52,female,160,56,21.875000,False,False,False,False,False,False,False,False,False,right,inpatient,"['EGD', 'colonoscopy']",4
+10-060,2,33,male,183,85,25.381469,False,False,False,False,False,False,False,False,False,left,outpatient,"['EGD', 'colonoscopy']",0
+10-061,3,49,male,176,62,20.015496,False,False,False,False,False,False,False,False,False,right,inpatient,['BSK'],1
+10-063,1,36,female,170,78,26.989619,False,False,False,False,False,False,False,False,False,right,inpatient,"['EGD', 'colonoscopy']",3
+10-064,1,73,male,174,82,27.084159,True,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'EUS']",1
+10-066,2,38,male,178,79,24.933720,False,False,False,False,False,False,False,False,False,right,inpatient,"['EGD', 'colonoscopy']",1
+10-067,2,59,male,184,100,29.536862,False,False,False,False,False,False,False,False,False,right,outpatient,['EGD'],1
+10-068,3,70,male,170,75,25.951557,False,False,False,False,False,False,False,False,False,right,inpatient,"['EGD', 'EUS']",2
+10-070,2,69,female,158,72,28.841532,False,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'EUS']",2
+10-071,3,65,male,180,94,29.012346,False,False,False,False,False,False,False,False,False,right,inpatient,['BSK'],2
+10-073,3,78,male,173,84,28.066424,True,False,False,False,False,False,False,False,False,right,inpatient,['EBUS'],0
+10-074,2,77,female,163,60,22.582709,True,False,False,False,False,False,False,False,False,right,inpatient,['BSK'],0
+10-076,2,78,male,189,89,24.915316,True,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'EUS']",3
+10-079,2,60,female,164,64,23.795360,False,False,False,False,False,False,False,False,False,right,inpatient,['BSK'],4
+10-083,2,66,female,169,68,23.808690,False,False,False,False,False,False,False,False,False,left,outpatient,"['EGD', 'colonoscopy']",0
+10-084,1,31,female,165,80,29.384757,False,False,False,False,False,False,False,False,False,right,inpatient,['EUS'],4
+10-085,3,75,female,162,165,62.871513,False,True,False,False,False,False,False,False,False,right,inpatient,"['EGD', 'EUS']",0
+10-086,2,79,female,160,58,22.656250,True,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'colonoscopy']",1
+10-087,2,59,male,182,91,27.472527,False,False,False,False,False,False,False,False,False,left,outpatient,"['EGD', 'EUS']",4
+10-088,2,64,female,174,81,26.753864,False,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'colonoscopy']",4
+10-089,1,43,male,185,92,26.880935,False,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'colonoscopy']",4
+10-091,3,74,male,173,90,30.071168,True,False,False,False,False,False,False,False,False,right,outpatient,"['BSK', 'EBUS']",2
+10-092,2,41,female,163,98,36.885092,True,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'colonoscopy']",3
+10-093,2,66,female,165,126,46.280992,True,False,False,False,False,False,False,False,False,right,inpatient,"['EGD', 'colonoscopy']",1
+10-094,2,75,female,159,49,19.382145,True,False,False,False,False,False,False,False,False,right,outpatient,['EUS'],4
+10-095,3,81,male,175,67,21.877551,False,False,False,False,False,False,False,False,False,right,inpatient,['BSK'],0
+10-096,2,61,male,183,128,38.221506,True,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'colonoscopy']",2
+10-097,2,56,female,170,95,32.871972,False,False,False,False,False,False,False,False,False,left,outpatient,['EUS'],4
+10-098,2,44,female,158,54,21.631149,False,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'colonoscopy']",4
+10-099,2,38,male,170,80,27.681661,False,False,False,False,False,False,False,False,False,right,outpatient,['colonoscopy'],4
+10-101,3,71,female,158,88,35.250761,False,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'EUS']",2
+10-102,2,47,male,176,100,32.283058,False,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'colonoscopy']",3
+10-104,2,55,male,178,92,29.036738,False,False,False,False,False,False,False,False,False,right,inpatient,"['BSK', 'EBUS']",1
+10-105,3,48,male,180,58,17.901235,False,True,False,False,False,False,False,False,False,right,inpatient,['colonoscopy'],2
+10-107,2,50,male,180,120,37.037037,True,False,False,False,False,False,False,False,False,right,inpatient,['EGD'],1
+10-109,2,80,female,140,52,26.530612,False,False,False,False,False,False,False,False,False,right,outpatient,['EUS'],2
+10-110,2,68,male,170,90,31.141869,False,True,False,False,False,False,False,False,False,right,inpatient,['EGD'],4
+10-111,1,30,female,174,74,24.441802,False,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'EUS']",0
+10-112,2,41,female,170,77,26.643599,False,False,False,False,False,False,False,False,False,right,outpatient,['EUS'],3
+10-113,1,29,male,175,75,24.489796,False,False,False,False,False,False,False,False,False,right,outpatient,['EUS'],2
+10-114,2,45,male,174,86,28.405338,True,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'colonoscopy']",3
+10-115,2,51,male,180,100,30.864198,True,False,False,False,False,False,False,False,False,right,inpatient,"['BSK', 'EBUS']",0
+10-116,3,75,female,174,74,24.441802,True,False,False,False,False,False,False,False,False,right,inpatient,"['EGD', 'EUS']",0
+10-117,3,56,male,172,89,30.083829,False,False,False,False,False,False,False,False,False,right,inpatient,"['BSK', 'EBUS']",4
+10-118,2,80,female,169,74,25.909457,False,False,False,False,False,False,False,False,False,right,outpatient,['colonoscopy'],3
+10-119,3,52,male,170,93,32.179931,True,False,False,False,False,False,False,False,False,right,inpatient,['EUS'],2
+10-120,2,55,female,164,70,26.026175,False,False,False,False,False,False,False,False,False,right,outpatient,"['BSK', 'EBUS']",0
+10-122,2,46,male,180,122,37.654321,True,False,False,False,False,False,False,False,False,right,inpatient,"['EGD', 'colonoscopy']",1
+10-124,2,69,male,176,90,29.054752,True,False,False,False,False,False,False,False,False,right,outpatient,['colonoscopy'],3
+10-125,3,46,female,174,110,36.332409,True,False,False,False,False,False,False,False,True,right,inpatient,"['EGD', 'EUS']",2
+10-126,3,38,female,155,65,27.055151,True,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'colonoscopy']",3
+10-127,2,53,male,190,82,22.714681,True,False,False,False,False,False,False,False,False,right,inpatient,"['EGD', 'EUS']",2
+10-128,2,74,female,154,60,25.299376,False,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'colonoscopy']",0
+10-129,2,64,male,177,71,22.662709,False,False,False,False,False,False,False,False,False,right,outpatient,['colonoscopy'],1
+10-130,2,66,male,165,68,24.977043,False,False,False,False,False,False,True,False,False,left,inpatient,['BSK'],2
+10-131,3,80,male,168,79,27.990363,False,False,False,False,False,False,False,False,False,right,inpatient,['BSK'],4
+10-133,2,79,female,175,80,26.122449,True,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'EUS']",4
+10-134,2,77,female,157,58,23.530366,True,False,False,False,False,False,False,False,False,right,inpatient,['EUS'],0
+10-135,2,66,male,168,87,30.824830,True,False,False,False,False,False,True,False,False,left,inpatient,"['EGD', 'colonoscopy']",3
+10-136,3,59,female,165,115,42.240588,True,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'colonoscopy']",2
+10-138,1,55,male,178,81,25.564954,False,False,False,False,False,False,False,False,False,right,inpatient,"['EGD', 'EUS']",3
+10-139,2,73,male,175,73,23.836735,False,False,False,False,True,False,False,False,False,right,inpatient,"['EGD', 'colonoscopy']",2
+10-140,3,52,male,175,80,26.122449,False,False,False,False,True,False,False,False,False,right,inpatient,['colonoscopy'],1
+10-141,3,45,female,168,110,38.973923,False,False,False,False,True,False,False,False,False,right,outpatient,['colonoscopy'],4
+10-142,2,75,male,155,50,20.811655,False,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'EUS']",1
+10-143,3,75,male,172,100,33.802055,False,False,False,False,False,False,False,False,False,left,inpatient,['EGD'],2
+10-144,2,41,female,174,59,19.487383,False,False,False,False,False,False,False,False,False,right,outpatient,['colonoscopy'],3
+10-146,2,30,female,162,56,21.338211,False,False,False,False,False,False,False,False,False,right,inpatient,['EUS'],1
+10-147,2,52,male,164,68,25.282570,False,True,False,False,False,False,False,False,False,right,inpatient,['EUS'],2
+10-149,2,65,female,162,59,22.481329,False,False,False,False,False,False,False,False,False,right,outpatient,['colonoscopy'],4
+10-150,2,62,female,157,34,13.793663,False,True,False,False,False,False,False,False,False,right,inpatient,['EUS'],3
+10-151,3,79,male,182,75,22.642193,True,False,False,False,False,False,False,False,False,right,inpatient,['BSK'],0
+10-152,3,60,male,181,113,34.492232,False,False,False,False,False,False,False,False,False,right,outpatient,['EGD'],3
+10-153,2,67,female,158,64,25.636917,False,False,False,False,False,False,False,False,False,right,inpatient,"['EGD', 'EUS']",4
+10-154,2,66,male,159,78,30.853210,False,False,False,False,False,False,False,False,False,right,inpatient,['BSK'],3
+10-155,2,60,male,163,116,43.659904,False,False,False,False,False,False,False,False,False,right,inpatient,"['EGD', 'EUS']",1
+10-156,1,61,male,175,75,24.489796,False,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'EUS']",4
+10-157,3,79,male,175,63,20.571429,False,False,False,False,False,False,False,False,False,right,inpatient,"['EGD', 'EUS']",1
+10-158,3,74,male,163,79,29.733900,True,False,False,False,False,False,False,False,False,right,inpatient,"['EGD', 'colonoscopy']",0
+10-160,2,82,male,180,80,24.691358,False,False,False,False,False,False,False,False,False,right,outpatient,['colonoscopy'],4
+10-161,3,59,female,158,61,24.435187,False,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'EUS']",2
+10-162,3,75,female,165,58,21.303949,False,True,False,False,False,False,False,False,False,right,inpatient,['BSK'],1
+10-163,3,62,male,171,65,22.229062,False,True,False,False,False,False,False,False,False,right,inpatient,"['BSK', 'EBUS']",0
+10-164,2,75,male,176,80,25.826446,True,True,False,False,False,False,False,False,False,right,inpatient,['EUS'],3
+10-166,2,37,female,167,72,25.816630,False,False,False,False,False,False,True,False,False,right,outpatient,"['EGD', 'colonoscopy']",4
+10-167,2,26,male,189,74,20.716105,False,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'colonoscopy']",0
+10-168,3,47,female,160,48,18.750000,False,False,False,False,False,False,False,False,False,right,inpatient,"['EGD', 'EUS']",3
+10-169,3,69,female,142,41,20.333267,False,False,False,False,False,False,False,False,False,right,inpatient,['BSK'],1
+10-171,2,60,male,178,108,34.086605,False,False,False,False,False,False,False,False,False,left,inpatient,['colonoscopy'],2
+10-172,2,79,male,180,70,21.604938,False,False,False,False,False,False,False,False,False,left,outpatient,"['EGD', 'EUS']",0
+10-173,2,83,male,167,67,24.023809,False,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'EUS']",4
+10-176,3,59,female,160,80,31.250000,False,False,False,False,False,False,False,False,False,right,outpatient,['EUS'],2
+10-177,2,56,female,164,68,25.282570,False,False,False,False,False,False,False,False,False,right,inpatient,"['EGD', 'colonoscopy']",0
+10-178,2,80,male,178,83,26.196187,False,False,False,False,False,False,False,False,False,right,inpatient,"['EGD', 'EUS']",3
+10-180,2,42,female,166,67,24.314124,False,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'colonoscopy']",0
+10-182,2,76,female,164,72,26.769780,False,False,False,False,False,False,False,False,False,right,outpatient,['colonoscopy'],3
+10-183,3,56,male,173,64,21.383942,False,False,False,False,False,False,False,False,False,right,inpatient,"['EGD', 'colonoscopy']",1
+10-184,3,74,female,158,78,31.244993,False,False,False,False,False,False,False,False,False,right,inpatient,['EBUS'],3
+10-185,2,83,male,174,75,24.772097,False,False,False,False,False,False,False,False,False,right,inpatient,"['BSK', 'EBUS']",3
+10-187,2,63,male,177,82,26.173833,False,False,False,False,False,False,False,False,False,left,inpatient,"['BSK', 'EBUS']",3
+10-188,2,21,male,182,68,20.528922,False,False,False,False,False,False,False,False,False,left,outpatient,"['EGD', 'colonoscopy']",0
+10-190,2,47,male,187,88,25.165146,False,False,False,False,False,False,False,False,False,right,outpatient,['EGD'],1
+10-191,3,45,female,168,72,25.510204,False,False,False,False,False,False,False,False,False,right,inpatient,"['EGD', 'EUS']",2
+10-192,2,37,male,194,78,20.724838,False,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'EUS']",0
+10-193,1,52,female,173,90,30.071168,False,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'colonoscopy']",0
+10-194,3,65,male,159,47,18.591037,False,False,False,False,False,False,False,False,False,left,inpatient,"['BSK', 'EBUS']",4
+10-195,3,81,male,184,115,33.967391,True,False,False,False,False,False,False,False,False,right,outpatient,['colonoscopy'],2
+10-197,2,37,female,165,95,34.894399,True,False,False,False,False,False,False,False,False,right,inpatient,"['EGD', 'EUS']",4
+10-198,2,78,male,171,73,24.964946,False,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'EUS']",2
+10-199,3,62,male,168,60,21.258503,False,False,False,False,False,False,False,False,False,right,inpatient,['EUS'],3
+10-200,2,68,female,175,79,25.795918,True,False,False,False,False,False,False,False,False,left,outpatient,['EUS'],1
+10-201,2,59,male,180,113,34.876543,False,False,False,False,False,False,True,False,False,right,outpatient,['EGD'],1
+10-202,3,64,male,176,85,27.440599,False,False,False,False,False,False,True,False,False,right,inpatient,['colonoscopy'],4
+10-204,2,73,female,168,76,26.927438,True,False,False,False,False,False,False,False,False,right,outpatient,['colonoscopy'],3
+10-205,1,49,female,173,80,26.729927,False,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'colonoscopy']",0
+10-206,3,74,female,167,75,26.892323,False,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'EUS']",1
+10-207,3,77,male,182,86,25.963048,True,False,False,False,False,False,True,False,False,right,inpatient,"['EGD', 'EUS']",3
+10-208,3,64,male,170,61,21.107266,True,False,False,False,False,False,True,False,False,left,inpatient,"['EGD', 'EUS']",3
+10-209,3,60,female,174,68,22.460034,True,False,False,False,False,False,False,False,False,right,inpatient,"['EGD', 'EUS']",1
+10-211,1,39,male,180,85,26.234568,False,False,False,False,False,False,False,False,False,right,inpatient,"['BSK', 'EBUS']",4
+10-212,2,67,male,150,69,30.666667,False,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'EUS']",0
+10-214,3,67,male,164,101,37.552052,False,False,False,False,False,False,False,False,False,right,inpatient,['EUS'],0
+10-215,2,53,female,155,54,22.476587,True,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'EUS']",0
+10-216,2,58,female,164,50,18.590125,False,False,False,False,False,False,False,False,False,right,inpatient,['EUS'],1
+10-218,3,80,female,165,80,29.384757,False,False,False,False,False,False,True,False,False,left,outpatient,"['EGD', 'EUS']",1
+10-219,2,81,female,170,80,27.681661,False,False,False,False,False,False,False,False,False,left,outpatient,"['EGD', 'EUS']",1
+10-220,2,80,female,153,47,20.077748,False,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'EUS']",0
+10-221,2,63,female,163,64,24.088223,False,False,False,False,False,False,False,False,False,right,outpatient,"['EGD', 'EUS', 'colonoscopy']",4
+10-222,2,43,male,173,85,28.400548,True,True,False,False,True,False,True,False,False,right,outpatient,"['EGD', 'colonoscopy']",1
+10-223,2,71,female,158,90,36.051915,True,True,False,False,True,False,True,False,False,right,outpatient,"['EGD', 'EUS']",4
+10-224,3,71,male,178,109,34.402222,True,False,False,False,False,False,False,False,False,right,inpatient,"['BSK', 'EBUS']",4
