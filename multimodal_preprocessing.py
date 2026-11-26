@@ -1,101 +1,141 @@
 
-# preprocess_multimodal.py
+# multimodal_preprocessing.py
+
 from pathlib import Path
 import h5py
 import numpy as np
 import pandas as pd
+
 from eeg_preprocessing import stats, channel_names
 
-ROOT = Path("data/training")
-OUT = Path("data/processed")
 
-eeg = pd.read_csv(OUT / "eeg_features.csv")
-clinical = pd.read_csv(OUT / "clinical_features.csv")
+def preprocess_multimodal(
+    data_dir,
+    eeg_features,
+    clinical_features,
+    output_path=None,
+    signals_filename="signals.h5"
+):
+    """
+    Combine EEG, clinical, ECG, PLETH, RESP and
+    numerics features for training or test data.
+    """
 
-assert eeg.episode_id.is_unique
-assert clinical.episode_id.is_unique
-assert set(eeg.episode_id) == set(clinical.episode_id)
+    data_dir = Path(data_dir)
 
-modalities = ["ecg", "pleth", "resp", "numerics"]
-rows = []
+    # Accept DataFrames or CSV paths
+    eeg = (
+        pd.read_csv(eeg_features)
+        if not isinstance(eeg_features, pd.DataFrame)
+        else eeg_features.copy()
+    )
 
-with h5py.File(ROOT / "signals.h5", "r") as h5:
-    for eid in eeg.episode_id:
-        ep = h5[f"episodes/{eid}"]
-        row = {"episode_id": eid}
+    clinical = (
+        pd.read_csv(clinical_features)
+        if not isinstance(clinical_features, pd.DataFrame)
+        else clinical_features.copy()
+    )
 
-        for modality in modalities:
-            if modality not in ep:
-                row[f"{modality}_available"] = 0
-                continue
+    assert eeg.episode_id.is_unique
+    assert clinical.episode_id.is_unique
+    assert set(eeg.episode_id) == set(clinical.episode_id)
 
-            g = ep[modality]
-            t = g["time_s"][:]
-            x = g["values"][:]
+    modalities = ["ecg", "pleth", "resp", "numerics"]
+    rows = []
 
-            if x.ndim == 1:
-                x = x[:, None]
+    with h5py.File(
+        data_dir / signals_filename, "r"
+    ) as h5:
 
-            names = channel_names(g, x.shape[1])
-            row[f"{modality}_available"] = int(
-                len(t) > 0 and np.isfinite(x).any()
-            )
+        for eid in eeg.episode_id:
+            ep = h5[f"episodes/{eid}"]
+            row = {"episode_id": eid}
 
-            for j, name in enumerate(names):
-                key = f"{modality}_{name}"
-                row.update(stats(t, x[:, j], key))
+            for modality in modalities:
 
-                # Recent five-second summary
-                mask = (
-                    np.isfinite(t)
-                    & np.isfinite(x[:, j])
-                    & (t >= -5)
-                    & (t < 0)
+                if modality not in ep:
+                    row[f"{modality}_available"] = 0
+                    continue
+
+                g = ep[modality]
+                t = g["time_s"][:]
+                x = g["values"][:]
+
+                if x.ndim == 1:
+                    x = x[:, None]
+
+                names = channel_names(g, x.shape[1])
+
+                row[f"{modality}_available"] = int(
+                    len(t) > 0 and np.isfinite(x).any()
                 )
-                row[f"{key}_recent5_mean"] = (
-                    np.mean(x[mask, j])
-                    if mask.any() else np.nan
-                )
 
-        rows.append(row)
+                for j, name in enumerate(names):
+                    key = f"{modality}_{name}"
 
-physio = pd.DataFrame(rows)
+                    # Original training feature extraction
+                    row.update(stats(t, x[:, j], key))
 
-multimodal = clinical.merge(
-    eeg.drop(columns=["recording_id"], errors="ignore"),
-    on="episode_id", validate="one_to_one"
-).merge(
-    physio, on="episode_id", validate="one_to_one"
-)
+                    # Original recent five-second mean
+                    mask = (
+                        np.isfinite(t)
+                        & np.isfinite(x[:, j])
+                        & (t >= -5)
+                        & (t < 0)
+                    )
 
-assert multimodal.episode_id.is_unique
-assert len(multimodal) == 1324
+                    row[f"{key}_recent5_mean"] = (
+                        np.mean(x[mask, j])
+                        if mask.any()
+                        else np.nan
+                    )
 
-multimodal.to_csv(
-    OUT / "multimodal_features.csv", index=False
-)
+            rows.append(row)
 
-print("Multimodal features:", multimodal.shape)
-print("Missing cells:", int(multimodal.isna().sum().sum()))
-import pandas as pd
+    physio = pd.DataFrame(rows)
 
-clinical = pd.read_csv("data/processed/clinical_features.csv")
-multimodal = pd.read_csv("data/processed/multimodal_features.csv")
+    multimodal = clinical.merge(
+        eeg.drop(
+            columns=["recording_id"],
+            errors="ignore"
+        ),
+        on="episode_id",
+        validate="one_to_one"
+    ).merge(
+        physio,
+        on="episode_id",
+        validate="one_to_one"
+    )
 
-eleveld_cols = [
-    c for c in clinical.columns
-    if c.startswith("eleveld_")
-]
+    assert multimodal.episode_id.is_unique
+    assert len(multimodal) == len(eeg)
 
-print("Clinical shape:", clinical.shape)
-print("Multimodal shape:", multimodal.shape)
-print("Eleveld columns:", len(eleveld_cols))
+    if output_path is not None:
+        output_path = Path(output_path)
+        output_path.parent.mkdir(
+            parents=True,
+            exist_ok=True
+        )
 
-print("\nNew Eleveld features:")
-print(clinical.filter(regex=r"_index_delta$").head())
+        multimodal.to_csv(
+            output_path,
+            index=False
+        )
 
-print("\nMissing Eleveld values:")
-print(clinical[eleveld_cols].isna().sum().sum())
+    print("Multimodal features:", multimodal.shape)
+    print(
+        "Missing cells:",
+        int(multimodal.isna().sum().sum())
+    )
 
-print("\nEpisode IDs identical:",
-      set(clinical.episode_id) == set(multimodal.episode_id))
+    return multimodal
+
+
+if __name__ == "__main__":
+
+    preprocess_multimodal(
+        data_dir="data/training",
+        eeg_features="data/processed/eeg_features.csv",
+        clinical_features="data/processed/clinical_features.csv",
+        output_path="data/processed/multimodal_features.csv"
+    )

@@ -108,21 +108,58 @@ def extract_eeg(group, prefix):
 
     return features
 
-episodes = pd.read_csv(ROOT / "episodes.csv")
-rows = []
 
-with h5py.File(ROOT / "signals.h5", "r") as h5:
-    for eid in episodes.episode_id:
-        row = {"episode_id": eid}
-        ep = h5[f"episodes/{eid}"]
-        for modality in ["eeg", "peeg"]:
-            if modality in ep:
-                row.update(extract_eeg(ep[modality], modality))
-        rows.append(row)
+def preprocess_eeg(
+    data_dir,
+    episodes_filename="episodes.csv",
+    signals_filename="signals.h5",
+    output_path=None
+):
+    data_dir = Path(data_dir)
 
-features = pd.DataFrame(rows)
-assert features.episode_id.is_unique
-assert len(features) == len(episodes)
+    episodes = pd.read_csv(
+        data_dir / episodes_filename
+    )
 
-features.to_csv(OUT / "eeg_features.csv", index=False)
-print("EEG features:", features.shape)
+    rows = []
+
+    with h5py.File(
+        data_dir / signals_filename, "r"
+    ) as h5:
+
+        for eid in episodes.episode_id:
+            row = {"episode_id": eid}
+            ep = h5[f"episodes/{eid}"]
+
+            for modality in ["eeg", "peeg"]:
+                if modality in ep:
+                    row.update(
+                        extract_eeg(ep[modality], modality)
+                    )
+
+            rows.append(row)
+
+    features = pd.DataFrame(rows)
+
+    assert features.episode_id.is_unique
+    assert len(features) == len(episodes)
+
+    if output_path is not None:
+        output_path = Path(output_path)
+        output_path.parent.mkdir(
+            parents=True,
+            exist_ok=True
+        )
+        features.to_csv(output_path, index=False)
+
+    print("EEG features:", features.shape)
+
+    return features
+
+
+if __name__ == "__main__":
+    preprocess_eeg(
+        data_dir=ROOT,
+        output_path=OUT / "eeg_features.csv"
+    )
+
